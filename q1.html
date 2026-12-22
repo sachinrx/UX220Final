@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Post action attribute</title>
+</head>
+<body>
+    <header>
+        <h1>Post action attribute</h1>
+    </header>
+    <main>
+        <h2>http://localhost:3002/send/</h2>
+        <p>
+            This form uses method="post" to send data to a server on localhost.
+            It will not work for ordinary GitHub Pages visitors because localhost
+            refers to each visitor's own computer, not the GitHub Pages server.
+            It could only work for someone running a server on port 3002 locally.
+        </p>
+
+        <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+        <p>
+            This form also sends data using method="post", but its action points
+            to a public HTTPS server instead of localhost. A form hosted on GitHub
+            Pages can submit to an external server if that server is still online
+            and accepts the request. GitHub Pages itself cannot process POST
+            requests, and this particular Heroku service may no longer be running.
+        </p>
+    </main>
+    <footer>
+        <p>Both forms use POST; their action URLs determine where the data goes.</p>
+    </footer>
+</body>
+</html>
